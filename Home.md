@@ -1,0 +1,2 @@
+Welcome to the MachineControl wiki! This project was initially designed to control the power supply of your Mystcraft oil rigs, but it can be adapted to emit a Redstone signal when you type the order to do so.
+![An example of a oil rig in a Mystcraft world, using MachineControl.](https://i.postimg.cc/4xpp25Dz/machine-control-example-1.png)
