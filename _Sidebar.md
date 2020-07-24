@@ -1,3 +1,3 @@
-Installer Pastebin: [cJkn6xuk](https://pastebin.com/cJkn6xuk)
+Installer Pastebin: [GYguDsXN](https://pastebin.com/GYguDsXN)
 <br>
 [Install Instructions](https://github.com/Tomodachi94/MachineControl/wiki/Tutorial)
